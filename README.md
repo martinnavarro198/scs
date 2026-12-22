@@ -65,15 +65,15 @@ The simulation is composed of 3 panels.
 ### Collectors
 - Solar collectors are an essential part of the system. In its interior, a fluid circulates which heats up due to the capture of solar radiation. This heat is subsequently stored through an accumulation system.
 
-| Controlled parameters     | Units         | Range    |                                                                       |
-| --------------------------|:-------------:| --------:| ---------------------------------------------------------------------:|
-| *Tilt angle*              |  ° (degrees)  | 0 to 180 |![alt text](./img_samples/tilt.gif)                                    |
-| *Orientation angle*       |  ° (degrees)  | 0 to 360 |![alt text](./img_samples/orientation.gif)                             |
-| *Collection area*         |      m²       | 0.5 to 2 |![alt text](./img_samples/area.gif)                                    |
-| *Number of collectors*    |       -       |  0 to *  |                                                                       |
-| *Heat Loss coeficient 1*  |    W/m²°C     |  0 to *  |                                                                       |
-| *Heat Loss coeficient 2*  |    W/m²°C     |  0 to *  |                                                                       |
-| *Optical efficiency*      |       -       |  0 to *  |                                                                       |
+| Controlled parameters     | Units         | Range        |                                                                   |
+| --------------------------|:-------------:| ------------:| -----------------------------------------------------------------:|
+| *Tilt angle*              |  ° (degrees)  | 0 to 180     |![alt text](./img_samples/tilt.gif)                                |
+| *Orientation angle*       |  ° (degrees)  | 0 to 360     |![alt text](./img_samples/orientation.gif)                         |
+| *Collection area*         |      m²       | 0.5 to 2     |![alt text](./img_samples/area.gif)                                |
+| *Number of collectors*    |       -       |  0 to *      |                                                                   |
+| *Heat Loss coeficient 1*  |    W/m²°C     |  0 to *      |                                                                   |
+| *Heat Loss coeficient 2*  |    W/m²°C     |  0 to *      |                                                                   |
+| *Optical efficiency*      |       -       |  0 to *      |                                                                   |
 
 &nbsp;
 | Displayed parameters      | Units         | Range    |
